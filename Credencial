@@ -1,0 +1,90 @@
+
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+
+<script src="../../../js/html2canvas.min.js"></script>
+<link href="../../../estilos/sic.css" rel="stylesheet" type="text/css">
+<link href="../../../estilos/bootstrap4.2.1.min.css" rel="stylesheet"  type="text/css">
+ 
+<style>
+@font-face {
+  font-family: "Novecento_negrita";
+  src: url("../../../fonts/Novecento CondBold.otf");
+
+  font-family: "Novecento_normal";
+  src: url("../../../fonts/Novecento CondBook.otf");
+}
+                                
+</style>
+    
+</head>
+
+
+<body>
+    
+<div style="position:relative" id="Ajax_credenzial">
+    <img src="Plan_cred_alumno_EA25.png" width="302px" height="480px" hspace="2" vspace="2" />
+    
+    <div style="position:absolute; top:130; left:164; font-size:19px; width:140px; height:30px; text-align:left; line-height:17px; font-family:'Novecento_negrita'; color:#002855;">
+        <b> DANIEL </b>
+    </div>
+    <!--font-family:Novecento_normal; font-family:Novecento_negrita;-->
+    <div style="position:absolute; top:168; left:164; font-size:19px; width:140px; height:30px; text-align:left; line-height:17px; font-family:'Novecento_normal'; color:#002855;">
+        GONZALEZ COLIN
+    </div>
+    
+    <div style="position:absolute; top:270; left:52; font-size:12px; width:250px; color:#002855; text-align:left; font-family:Novecento_normal;">
+        <b> ESTUDIANTE : 2021126006 </b>
+    </div>
+    
+    <div style="position:absolute; top:290; left:52; font-size:12px; width:250px; color:#002855; text-align:left; font-family:Novecento_normal;">
+        <b> 49180310077 </b>
+    </div>
+    
+    <div style="position:absolute; top:310; left:52; font-size:12px; width:250px; color:#002855; text-align:left; font-family:Novecento_normal;">
+        <b> MAYO - AGOSTO 2025 </b>
+    </div>
+        
+    <div style="position:absolute; top:332; left:52; font-size:12px; width:250px; color:#002855; text-align:left; font-family:Novecento_normal;">
+       <b> INGENIERÍA QUÍMICA / UTSJR  </b>
+    </div>
+    
+        
+    <div style="position:absolute; top:123; left:18;">
+        <img border="0" src="../../../imagenes/kredencialez/39204.png" width="142" height="136" />
+        <!--    Foto    -->
+    </div>
+    
+    <div style="position:absolute; top:375; left:95;" align="center">
+        <img border="0" src="39204_qr.png" width="115" height="110"/>
+        <!--  QR Acceso -->
+    </div>
+        
+    <div style="position:absolute; top:202; left:166;" align="center">
+        <img border="0" src="39204_qr_link.png" width="60" height="58"/>
+        <!--  QR ID -->
+    </div>
+    
+</div> 
+
+<div class="row">
+    <div class="col-8 mx-auto">
+        <button id="download" style="width: 200px;" class="btn btn-primary">Descargar Imagen</button>
+    </div>
+</div>
+
+<script>
+document.getElementById('download').addEventListener('click', function() {
+    html2canvas(document.getElementById('Ajax_credenzial')).then(canvas => {
+        let link = document.createElement('a');
+        link.href = canvas.toDataURL('image/png');
+        link.download = 'credencial_alumno.png';
+        link.click();
+    });
+});
+</script>
+
+
+</body>
+</html>
